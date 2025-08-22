@@ -1,10 +1,13 @@
 # CSE110: Programming Language I  
+  
 
 This course introduces students to the fundamentals of computer programming. The course begins with basic operations, data types, operators, decision-making, and iterations, and progresses to advanced concepts such as lists, tuples, dictionaries, classes, and objects. Students will also gain hands-on experience in building and testing small computer programs using **Python 3**.  
 
 The course includes a **compulsory 3-hour weekly lab session** to reinforce theoretical concepts through practical problem-solving and program design.  
 
 ---
+## 👨‍🏫 Course Instructor  
+**Md. Sabbir Ahmed (SBA)**  
 
 ## 🎯 Learning Outcomes  
 
@@ -14,14 +17,6 @@ By the end of this course, students will be able to:
 - Apply solution patterns to relevant real-world problems (**Critical Thinking Skills**)  
 - Analyze computer programs and verify their outputs (**Quantitative Skills**)  
 - Design and implement small computer programs (**Critical Thinking Skills**)  
-
----
-
-## 📚 Teaching-Learning Methodology  
-- Interactive discussions  
-- Recitation and oral questions answered by students  
-- Problem-solving exercises  
-- Hands-on programming during weekly lab sessions  
 
 ---
 
@@ -37,5 +32,3 @@ By the end of this course, students will be able to:
 
 ---
 
-## 👨‍🏫 Course Instructor  
-**Md. Sabbir Ahmed (SBA)**  
